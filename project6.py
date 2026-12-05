@@ -114,7 +114,7 @@ while user_choice!=5:
                 borrowed_books+=1
         print(f"Total numbers of books in the library: {lower_case_books_count}\nAvailable books: {available_books}\nBorrowed books: {borrowed_books}")
 
-    elif user_choice==5:
+    elif user_choice==5: #5- Exit
         print("Have a nice day!")
         
     else:
