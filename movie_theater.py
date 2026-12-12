@@ -460,7 +460,6 @@ def main():
             display_customer_history()
         elif choice == "10":
             movie_popularity_report()
-
         elif choice == "0":
             print("Thank you for using our system!")
             break
